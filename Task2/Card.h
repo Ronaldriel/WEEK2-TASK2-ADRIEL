@@ -1,0 +1,7 @@
+#pragma once
+#include <string>
+
+struct Card {
+    std::string rank;
+    std::string suit;
+};
