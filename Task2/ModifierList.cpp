@@ -12,5 +12,6 @@ void AutoBlackJackModifier::apply(int& maxPlays, int& maxDiscards) {
 }
 
 std::string DoubleBlackJackModifier::getName() const { return "Double Blackjack"; }
+void DoubleBlackJackModifier::apply(int& maxPlays, int& maxDiscards) {
     std::cout << "[MODIFIER] DoubleBlackJack applied (placeholder)\n";
 }
